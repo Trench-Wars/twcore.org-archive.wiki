@@ -1,0 +1,25 @@
+[[TracNav(Index)]]
+= Links =
+This page contains use useful links related to TWCore and Java.
+
+
+== TWCore-related links ==
+ * [http://www.trenchwars.org Trench Wars] [[BR]]
+ The website of SSCU Trench Wars, the zone where TWCore comes from.
+
+ * [http://d1st0rt.sscentral.com D1st0rtion] [[BR]]
+ The website of D1st0rt, one of the programmers of TWCore. His website contains various TWCore and other bot-related resources that's worth visiting.
+
+== Continuum / Subspace related links ==
+ * SubSpace 1.34 Protocol List [[http://kirk.sscentral.com/docs/PacketList.zip RTF Document]] [[http://d1st0rt.sscentral.com/packets.html HTML]][[BR]]
+  ''"This is a comprehensive list of all the packets used in the SubSpace 1.34 protocol. Since not all of these are implemented in the 1.3a release of the BotCore, you may need to add them yourself if you wish to use them. (Note: This list is not yet complete)."'' -Admiral Kirk
+
+
+== Java-related links ==
+ * [http://java.sun.com Java.sun.com] [[BR]]
+   The home of Java. It contains anything you need related to Java - [http://developers.sun.com/downloads/ Downloads], [http://java.sun.com/docs/books/tutorial/ Tutorials], [http://forum.java.sun.com Forums] etc.
+
+
+[[BR]]
+
+Do you have links that should be here? You can add them yourself after you [/login login].
