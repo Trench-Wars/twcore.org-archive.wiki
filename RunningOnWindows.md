@@ -16,13 +16,13 @@ The following steps are described:
 *Directory structure* 
 The following directory structure is recommended and used throughout this guide:
 
-| `C:\Subspace` | |
-| `C:\Subspace\bin` | |
-| `C:\Subspace\bin\ant` | Ant installation |
-| `C:\Subspace\bin\svnkit` | SVNKit installation |
-| `C:\Subspace\bin\twcore` | TWCore main directory |
-| `C:\Subspace\bin\twcore\bin` | TWCore binary and configuration files |
-| `C:\Subspace\bin\twcore\src` | TWCore source export from repository |
+ |  `C:\Subspace`  |   | 
+ |  `C:\Subspace\bin`  |   | 
+ |  `C:\Subspace\bin\ant`  |  Ant installation  | 
+ |  `C:\Subspace\bin\svnkit`  |  SVNKit installation  | 
+ |  `C:\Subspace\bin\twcore`  |  TWCore main directory  | 
+ |  `C:\Subspace\bin\twcore\bin`  |  TWCore binary and configuration files  | 
+ |  `C:\Subspace\bin\twcore\src`  |  TWCore source export from repository  | 
 
 
 Problems while following this guide? Ask your question at the [/discussion forum]!

@@ -38,32 +38,32 @@
 
 *Here is the list of all _Games_ [wiki:Multibot Multibot] has to offer:* 
 * Using the *`ListGames`* command will retrieve this list of currently supported Game types.
-|[wiki:Multibot/acro acro]      |ballspec       |[wiki:Multibot/baseassault baseassault]|
-|bbj        |bfallout       |bountyhunter|
-|bship      |cnr            |commander|
-|conquer    |dangerous      |enigma|
-|fallout    |freezetag      |gangwars|
-|golden     |gravbomber     |hunt|
-|killer     |killrace       |marco|
-|payback    |platoon        |poker|
-|prodem     |rabbit         |raceelim|
-|revenge    |rps            |soccerrace|
-|spaceball  |speed          |starcon|
-|trivia     |tugawar        |untouchable|
-|zombies    |               |
+ | [wiki:Multibot/acro acro]       | ballspec        | [wiki:Multibot/baseassault baseassault] | 
+ | bbj         | bfallout        | bountyhunter | 
+ | bship       | cnr             | commander | 
+ | conquer     | dangerous       | enigma | 
+ | fallout     | freezetag       | gangwars | 
+ | golden      | gravbomber      | hunt | 
+ | killer      | killrace        | marco | 
+ | payback     | platoon         | poker | 
+ | prodem      | rabbit          | raceelim | 
+ | revenge     | rps             | soccerrace | 
+ | spaceball   | speed           | starcon | 
+ | trivia      | tugawar         | untouchable | 
+ | zombies     |                 | 
 
 *Here is a list of all the _Utilities_ [wiki:Multibot Multibot] has to offer:* 
 * Using the *`ListUtils`* command will retrieve this list of currently supported utilities.
-|antispawn  |art            |autopilot|
-|donations  |doors          |etc|
-|flags      |flagwarppt     |hotspots|
-|lagout     |messages       |objons|
-|poll       |prizes         |random|
-|remote     |safes          |shipc|
-|shiplimit  |shiprestrict   |spawnpmer|
-|[wiki:Multibot/spec spec]   |spec2          |[wiki:Multibot/standard standard]|
-|streak     |turret         |warp|
-|warprand   |watchtk        |
+ | antispawn   | art             | autopilot | 
+ | donations   | doors           | etc | 
+ | flags       | flagwarppt      | hotspots | 
+ | lagout      | messages        | objons | 
+ | poll        | prizes          | random | 
+ | remote      | safes           | shipc | 
+ | shiplimit   | shiprestrict    | spawnpmer | 
+ | [wiki:Multibot/spec spec]    | spec2           | [wiki:Multibot/standard standard] | 
+ | streak      | turret          | warp | 
+ | warprand    | watchtk         | 
 
 *__How to use:__* 
 
