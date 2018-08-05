@@ -1,7 +1,7 @@
 [[TracNav(Index)]]
 ^This tutorial has been copied with the approval of D1st0rt from [D1st0rt's website](http://d1st0rt.sscentral.com).^
 
-_Written by D1st0rt @ Saturday, 25 February 2006_[[BR]]
+_Written by D1st0rt @ Saturday, 25 February 2006_ 
 _Last updated: Tuesday, 30 May 2006_
 
 This is the second of two tutorials to demonstrate the use of TimerTasks. In this tutorial, we will go through how to use TimerTasks that repeat every so often. For this tutorial, we will be creating a new TWBot module, countdown, so make the file `twbotcountdown.java` in your bots/twbot folder. When a bot op uses !countdown, the module will send an arena message every second with the number of remaining seconds until time runs out. We also want to be able to !stop the currently running countdown.

@@ -2,7 +2,7 @@
 
 *(TODO)*
 
-Note: After exporting your project from the subversion repository with Eclipse make sure you set your project settings to java version 5 compability: [[BR]]
+Note: After exporting your project from the subversion repository with Eclipse make sure you set your project settings to java version 5 compability:  
 1. Right-click the TWCore project in the Java view
 1. Select _Properties_
 1. Click on _Java Compiler_ in the tree left

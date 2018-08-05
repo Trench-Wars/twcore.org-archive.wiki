@@ -3,7 +3,7 @@ For programming on TWCore you should try to follow the [Sun Code Conventions](ht
 However, there are a few exceptions:
 * The Sun code conventions prescribe making lines not longer than 80 characters. Instead it's recommended to not make lines longer than 120 characters.
 * Put opening braces "{" on the same line as the statement, rather than on a new line. Closing braces "}" may be on a new line.
-* Sun conventions specify that indentation should be 4 spaces, but not whether this should be done through tab-setting or an actual 4 spaces. We recommend that for TWCore programming the 4 spaces be actual spaces.[[BR]]See the [wiki:Programming#Make4spacesonatab Programming guide] on how to modify the Eclipse settings to do this automatically. [[BR]]
+* Sun conventions specify that indentation should be 4 spaces, but not whether this should be done through tab-setting or an actual 4 spaces. We recommend that for TWCore programming the 4 spaces be actual spaces. See the [wiki:Programming#Make4spacesonatab Programming guide] on how to modify the Eclipse settings to do this automatically.  
 
 Other highlights:
 * __Always__ put JavaDoc comments before methods and public class variables. This way we get automatic documentation of TWCore through the [/javadoc JavaDoc] and everything will be more clearer for other developers.  If you aren't familiar with JavaDoc conventions, take a look at other bots in TWCore, or read over the [official JavaDoc tutorial](http://java.sun.com/j2se/javadoc/writingdoccomments/) here.

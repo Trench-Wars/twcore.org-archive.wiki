@@ -2,7 +2,7 @@
 # Downloading TWCore
 
 Please follow the directions below to download TWCore:
-[[BR]]
+ 
 http://www.twcore.org/wiki/RunningOnWindows#DownloadingTwcore
 
 

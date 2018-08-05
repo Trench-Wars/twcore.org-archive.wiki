@@ -1,19 +1,19 @@
 [[TracNav(Index)]]
 The Trench Wars' Development Team encompasses four separate units that usually work in cohorts to develop all aspects of SSCU Trench Wars. 
 
-[[BR]]__TW Development Leader:__ *KrynetiX*[[BR]] [[BR]] 
+ __TW Development Leader:__ *KrynetiX*    
 
 
 The TW Bot Development Team (usually shortened into Bot Dev) is responsible for and develops Trench Wars' numerous bots. This team is part of the TW Dev team, which is responsible for all of the development within SSCU Trench Wars.
 
 The TW Bot Development Team currently consists of the following members:
 
-[[BR]]__TWBotDev Leader:__ *ThePAP/Trancid*[[BR]] 
+ __TWBotDev Leader:__ *ThePAP/Trancid*  
 
-[[BR]]__TWBotDev Asisstant:__ [[BR]] 
+ __TWBotDev Asisstant:__   
 
-[[BR]]
-__Senior Members:__[[BR]]
+ 
+__Senior Members:__ 
 Senior Members are trusted Team Management/Advanced members, They are promoted to show their dedication to Bot Development.
 -They have a say in what to do in an unexpected situations if the leader is offline.
 
@@ -26,8 +26,8 @@ Senior Members are trusted Team Management/Advanced members, They are promoted t
 * *WingZero*
 
 
-[[BR]]
-__Members:__[[BR]]
+ 
+__Members:__ 
 Members have full access on twcore.org's repository and access to the TW Dev Zone. To become a full member, a Junior Member must have completed a task/assignment, checked it into the repository, and successfully closed the ticket. They must also be trusted by the Team Management.
 
 
@@ -47,8 +47,8 @@ Members have full access on twcore.org's repository and access to the TW Dev Zon
 * *WillBy*
 
 
-[[BR]]
-__Junior Members:__[[BR]]
+ 
+__Junior Members:__ 
 Junior Members are part of the bot team but are either still learning/training or haven't completed their first assignment yet.
 
 
@@ -64,29 +64,29 @@ Junior Members are part of the bot team but are either still learning/training o
 * *TaxiToFlag*
 
 
-[[BR]]  
+   
 The TW Web Development Team (usually shortened into Web Dev) is responsible for and develops the site @ trenchwars.org and all it's subsidiaries. This team is part of the TW Dev team, which is responsible for all of the development within SSCU Trench Wars.
 
 The TW Web Development Team currently consists of the following members:
 
-[[BR]]__TWWebDev Leader:__ *o)-<|*[[BR]] 
+ __TWWebDev Leader:__ *o)-<|*  
 
 
-[[BR]]
-__Senior Members:__[[BR]]
+ 
+__Senior Members:__ 
 Senior Members are trusted Team Management/Advanced members, They are promoted to show their dedication to Web Development.
 -They have a say in what to do in an unexpected situations if the leader is offline.
 
 * *POiD*
 
-[[BR]]
-__Members:__[[BR]]
+ 
+__Members:__ 
 Members have full access on twcore.org's repository and access to the TW Dev Zone. To become a full member, a Junior Member must have completed a task/assignment, checked it into the repository, and successfully closed the ticket. They must also be trusted by the Team Management.
 
 
 
-[[BR]]
-__Junior Members:__[[BR]]
+ 
+__Junior Members:__ 
 Junior Members are part of the bot team but are either still learning/training or haven't completed their first assignment yet.
 
 
@@ -99,16 +99,16 @@ Junior Members are part of the bot team but are either still learning/training o
 * *KrynetiX*
 
 
-[[BR]] 
+  
 The TW Map Development Team (usually shortened into Map Dev) is responsible for the development of various maps, events, graphics and sound found throughout Trench Wars. This team is part of the TW Dev team, which is responsible for all of the development within SSCU Trench Wars.
 
 The TW Map Development Team currently consists of the following members:
 
-[[BR]]__TWMapDev Leader:__ *true_vision*[[BR]] 
+ __TWMapDev Leader:__ *true_vision*  
 
 
-[[BR]]
-__Senior Members:__[[BR]]
+ 
+__Senior Members:__ 
 Senior Members are trusted Team Management/Advanced members, They are promoted to show their dedication to Map Development.
 -They have a say in what to do in an unexpected situations if the leader is offline.
 
@@ -124,16 +124,16 @@ Senior Members are trusted Team Management/Advanced members, They are promoted t
 * *Sniperdemon*
 
 
-[[BR]]
-__Members:__[[BR]]
+ 
+__Members:__ 
 Members have full access on twcore.org's repository and access to the TW Dev Zone. To become a full member, a Junior Member must have completed a task/assignment, checked it into the repository, and successfully closed the ticket. They must also be trusted by the Team Management.
 
 * *Hack*
 * *wicket666*
 
 
-[[BR]]
-__Junior Members:__[[BR]]
+ 
+__Junior Members:__ 
 Junior Members are part of the team but are either still learning/training or haven't completed their first assignment yet.
 
 
@@ -144,16 +144,16 @@ Junior Members are part of the team but are either still learning/training or ha
 
 
 
-[[BR]] 
+  
 The TW Data Development Team (usually shortened into data) is responsible for the maintenance and development of Trench War's databases. This team is part of the TW Dev team, which is responsible for all of the development within SSCU Trench Wars.
 
 The TW Data Development Team currently consists of the following members:
 
-[[BR]]__DBA/DataLeader:__ *24*[[BR]] 
+ __DBA/DataLeader:__ *24*  
 
 
-[[BR]]
-__Senior Members:__[[BR]]
+ 
+__Senior Members:__ 
 Senior Members are trusted Team Management/Advanced members, They are promoted to show their dedication to persistence of data.
 -They have a say in what to do in an unexpected situations if the leader is offline.
 
@@ -162,21 +162,21 @@ Senior Members are trusted Team Management/Advanced members, They are promoted t
 * *o)-<|*
 
 
-[[BR]]
-__Members:__[[BR]]
+ 
+__Members:__ 
 Members have full access on twcore.org's repository and access to the TW Dev Zone. To become a full member, a Junior Member must have completed a task/assignment, checked it into the repository, and successfully closed the ticket. They must also be trusted by the Team Management.
 
 * *Ardour*
 
 
-[[BR]]
-__Junior Members:__[[BR]]
+ 
+__Junior Members:__ 
 Junior Members are part of the team but are either still learning/training or haven't completed their first assignment yet.
 
 
-[[BR]]
+ 
 
-The following developers have worked on TWCore in the past:[[BR]]
+The following developers have worked on TWCore in the past: 
 (in chronological/random order)
 
 * Dock> (Co-Creator)

@@ -1,7 +1,7 @@
 [[TracNav(Index)]]
 ^This tutorial has been copied with the approval of D1st0rt from [D1st0rt's website](http://d1st0rt.sscentral.com).^
 
-_Written by D1st0rt @ Friday, 19 November 2004_[[BR]]
+_Written by D1st0rt @ Friday, 19 November 2004_ 
 _Last updated: Monday, 12 June 2006_
 
 So you've got a bot, now you need it to do something. For this, the twcore comes with an EventRequester. If you want your bot to do something when an event happens, you need to request the event and then handle the event. Lets make our bot welcome players that come in.

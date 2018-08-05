@@ -1,20 +1,20 @@
- This bot is a host for _channels_ that allow a player to ?message or PM everyone on the channel so that information can be spread easily.[[BR]]
+ This bot is a host for _channels_ that allow a player to ?message or PM everyone on the channel so that information can be spread easily. 
 
 *__Accessed by:__*
 * *<ZH>+'s* can create channels.
 * Some commands my only be done by *SMod+_' and by '_Channel owners/operators*.
 
 *__Available commands:__*
-* *SMod+* commands:[[BR]]
-   * *`!help smod`*[[BR]]Returns the following commands:
+* *SMod+* commands: 
+   * *`!help smod`* Returns the following commands:
      * *`!addnews <news>:<url>`*          -- Adds a news article with <news> as the content and <url> for more info.
      * *`!delnews <#>`*                   -- Deletes news ID Number <#>.
      * *`!go <arena>`*                    -- Sends messagebot to <arena>.
      * *`!die`*                           -- Kills messagebot.
 
-* *<ZH>+* commands:[[BR]]
+* *<ZH>+* commands: 
    * *`!help`*                            -- PM me with !help channel for channel system help, !help message for  message system help.  !help news for news system help, !help smod for SMod command help.
-   * *`!help channel`*[[BR]]Returns the following commands:
+   * *`!help channel`* Returns the following commands:
      * *`!me`*                            -- Tells you what channels you have joined.
      * *`!join <channel>`*                -- Puts in request to join <channel>.
      * *`!quit <channel>`*                -- Removes you from <channel>.
@@ -34,8 +34,8 @@
      * *`!destroy <channel>`*             -- Destroys <channel>.
      * *`!accept <channel>:<name>`*       -- Accepts <name>'s request to join <channel>.
      * *`!decline <channel>:<name>`*      -- Declines <name>'s request to join <channel>.
-     * *`!create <channel>`*              -- Creates a channel with name <channel>.[[BR]]
-   * *`!help message`*[[BR]]Returns the following commands:
+     * *`!create <channel>`*              -- Creates a channel with name <channel>. 
+   * *`!help message`* Returns the following commands:
      * *`!messages`*                      -- PM's you all your message numbers.
      * *`!read`*                          -- Reads all unread messages.
      * *`!read <num>`*                    -- Reads you message <num>.
@@ -49,6 +49,6 @@
      * *`!delete read`*                   -- Deletes messages already read.
      * *`!delete all`*                    -- Deletes all messages.
      * *`!lmessage <name>:<message>`*     -- Leaves <message> for <name>.
-   * *`!help news`*[[BR]]Returns the following commands:
+   * *`!help news`* Returns the following commands:
      * *`!readnews <#>`*                  -- PM's you news article #<#>.
      * *`!listnews`*                      -- PM's you all the news article numbers.

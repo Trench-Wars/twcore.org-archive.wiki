@@ -1,7 +1,7 @@
 [[TracNav(Index)]]
 ^This tutorial has been copied with the approval of D1st0rt from [D1st0rt's website](http://d1st0rt.sscentral.com).^
 
-_Written by D1st0rt @ Saturday, 25 February 2006_[[BR]]
+_Written by D1st0rt @ Saturday, 25 February 2006_ 
 _Last updated: Saturday, 25 February 2006_
 
 This is the first of two tutorials to demonstrate the use of TimerTasks. In this one we will be dealing with Single-Use TimerTasks, meaning tasks that execute only once some time in the future. TWCore provides an easy way to manage these TimerTasks through the BotAction class, which I will attempt to illustrate in this tutorial with our good friend mybot. Our mybot module welcomes players whenever they enter the arena, but we only want it to greet players that have entered the arena for the first time in the last 10 minutes. Since parts of the mybot module stay the same, I'm only going to show changed sections of code in this tutorial.

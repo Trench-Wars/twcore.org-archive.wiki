@@ -1,7 +1,7 @@
 [[TracNav(Index)]]
 ^This tutorial has been copied with the approval of D1st0rt from [D1st0rt's website](http://d1st0rt.sscentral.com).^
 
-_Written by D1st0rt @ Saturday, 20 November 2004_[[BR]]
+_Written by D1st0rt @ Saturday, 20 November 2004_ 
 _Last updated: Saturday, 20 November 2004 _
 
 ~~Now we need to compile our bot. Open a command prompt in your twcore folder and type "bld mybot".~~ (Compilation goes automatic using Eclipse.) ~~Once its compiled,~~ 

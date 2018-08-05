@@ -4,7 +4,7 @@ This website serves as a central administration point for the Trench Wars Develo
 
 [[Include(Index)]]
 
-[[BR]]
+ 
 
 
 
@@ -17,8 +17,8 @@ This website serves as a central administration point for the Trench Wars Develo
 * [/newticket New Ticket] - Create a new ticket to report a bug or request an enhancement.
 * [/search Search] - Search through the tickets/forums/changesets and wiki.
 
-[[BR]]
-[[BR]][[BR]]
+ 
+  
 
 
 *Tickets overview*

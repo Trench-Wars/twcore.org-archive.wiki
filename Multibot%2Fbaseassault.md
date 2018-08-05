@@ -7,11 +7,11 @@ To use this game type, use *`!lock baseassault`* in the arena you wish to host.
 *`|   and the other tries to conquer it as quickly as possible.       |`*
 *`|   Once the base is conquered, the teams swap positions. Two       |`*
 *`|   game modes exist: a) Two rounds- the team with the fastest      |`*
-*`|   time wins. b) The game will continue until a time has not       |`*[[BR]]
+*`|   time wins. b) The game will continue until a time has not       |`* 
 *`|   been beaten. The current mode is ..`*
 
 *__Available commands__*
-* *`!help`*[[BR]]Returns available commands, such as:
+* *`!help`* Returns available commands, such as:
    * *`Commands for the BA module (Author: script)`*
    * *`!start`*                     -- Begins a match of Base Assault if the settings have been confirmed.
    * *`!stop`*                      -- Stops any current Base Assault matches.
@@ -28,6 +28,6 @@ To use this game type, use *`!lock baseassault`* in the arena you wish to host.
 _There is a hidden *`!manual`* command which is used to toggle a few automatic hosting features on or off (default is on)_
 
 *__Available commands to public__*
-* *`!help`*[[BR]]Returns available commands, such as:
+* *`!help`* Returns available commands, such as:
    * *`!status`*           -- Tells the status of the game.
    * *`!host`*             -- Tells who the current host is.

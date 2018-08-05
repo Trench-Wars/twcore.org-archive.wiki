@@ -1,7 +1,7 @@
 [[TracNav(Index)]]
 ^This tutorial has been copied with the approval of D1st0rt from [D1st0rt's website](http://d1st0rt.sscentral.com).^
 
-_Written by D1st0rt @ Friday, 19 November 2004_[[BR]]
+_Written by D1st0rt @ Friday, 19 November 2004_ 
 _Last updated: Wednesday, 02 March 2005_
 
 Uh oh, we have no control over our bot. Not to fear, thats what commands are for. Commands mainly utilize the CommandInterpreter, though technically you can do it without one. In order to make sure the wrong people don't use certain commands, we will use an OperatorList, which gives access to staff at the same level they are in your zone's moderate, smod and sysop.txt files.

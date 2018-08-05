@@ -1,7 +1,7 @@
  This is a utility of [wiki:Multibot Multibot]
 
 *__Available Commands:__*
-* *`!help`*[[BR]]Returns the following commands:
+* *`!help`* Returns the following commands:
    * *`!random <sizeOfFreqs>`*                      -- Randomizes players to freqs of a given size.
    * *`!teams <numberTeams>`*                       -- Makes the requested number of teams.
    * *`!door <-2 to 255>`*                          -- Changes door mode.  -2 and -1 are random/on-off modes.
